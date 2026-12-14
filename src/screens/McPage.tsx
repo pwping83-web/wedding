@@ -5,7 +5,7 @@ import Btn from '../components/mobile/Btn'
 import McProgressVideos from '../components/McProgressVideos'
 import McInquiryForm from '../components/McInquiryForm'
 import McInquirySuccessModal from '../components/McInquirySuccessModal'
-import { mcPagePackageLine, mcPageRegionLine } from '../config/marketingCopy'
+import { mcPageRegionLine } from '../config/marketingCopy'
 import { loadMcInquiryPrefill } from '../lib/mcInquiryPrefill'
 import { goToMarketing } from '../lib/marketingRoutes'
 
@@ -38,7 +38,6 @@ export default function McPage() {
 
         <div className="landing-card space-y-1 text-[14px] text-charcoal leading-relaxed text-center">
           <p className="font-semibold">{mcPageRegionLine}</p>
-          <p>{mcPagePackageLine}</p>
         </div>
 
         <McInquiryForm prefill={prefill} onSuccess={() => setShowSuccessModal(true)} />

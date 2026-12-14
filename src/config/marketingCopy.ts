@@ -10,7 +10,6 @@ export const outputMcCardBodyLine1 = '식순을 만든 MC가 리허설부터 본
 export const outputMcCardBodyLine2 = 'MC 신청 고객에게 40초 식전영상을 무료로 제작해 드립니다.'
 
 export const mcPageRegionLine = '수도권 진행'
-export const mcPagePackageLine = '사회 + 식전영상 패키지'
 
 export const mcPageBenefitTitle = 'MC 신청 고객 식전영상 무료 제작'
 
