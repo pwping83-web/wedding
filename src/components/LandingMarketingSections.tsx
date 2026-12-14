@@ -1,7 +1,5 @@
 import Btn from './mobile/Btn'
 import McProgressVideos from './McProgressVideos'
-import YouTubeLiteEmbed from './YouTubeLiteEmbed'
-import { SAMPLE_THUMB_URL, SAMPLE_VIDEO_ID } from '../config/marketing'
 import {
   landingMcBenefitLine,
   landingVideoBenefitLine,
@@ -35,11 +33,6 @@ export default function LandingMarketingSections() {
 
       <section className="landing-card space-y-4">
         <h2 className={sectionTitleClass}>{landingVideoSectionTitle}</h2>
-        <YouTubeLiteEmbed
-          videoId={SAMPLE_VIDEO_ID}
-          title="식전영상 샘플"
-          thumbUrl={SAMPLE_THUMB_URL}
-        />
         <p className="text-[13px] text-charcoal/90 text-center leading-relaxed [word-break:keep-all]">
           {landingVideoBenefitLine}
         </p>
