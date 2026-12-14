@@ -1,10 +1,6 @@
 import Btn from './mobile/Btn'
 import McProgressVideos from './McProgressVideos'
-import {
-  outputMcCardBodyLine1,
-  outputMcCardBodyLine2,
-  outputMcCardTitle,
-} from '../config/marketingCopy'
+import { outputMcCardBodyLine1, outputMcCardTitle } from '../config/marketingCopy'
 import type { AppData } from '../data'
 import { saveMcInquiryPrefill } from '../lib/mcInquiryPrefill'
 import { goToMarketing } from '../lib/marketingRoutes'
@@ -27,8 +23,6 @@ export default function McConversionCard({ data }: Props) {
         </h2>
         <p className="text-[13px] text-charcoal/85 leading-relaxed mt-2 [word-break:keep-all]">
           {outputMcCardBodyLine1}
-          <br />
-          {outputMcCardBodyLine2}
         </p>
       </div>
 
@@ -36,9 +30,6 @@ export default function McConversionCard({ data }: Props) {
 
       <div className="space-y-2">
         <Btn onClick={handleMcInquiry}>MC 상담 신청</Btn>
-        <Btn variant="secondary" onClick={() => goToMarketing('video')}>
-          식전영상 샘플 보기
-        </Btn>
       </div>
     </div>
   )

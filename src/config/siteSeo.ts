@@ -5,10 +5,10 @@ export const SITE_BRAND = 'ENX 웨딩 · MC'
 export const SEO_TITLE = 'AI 자동 식순 큐시트 | ENX 웨딩 MC · 예식 사회자 멘트'
 
 export const SEO_DESCRIPTION =
-  '예식 정보·식순·사회자 멘트를 5단계로 입력하면 AI가 큐시트를 만들어 드립니다. 인쇄·이메일 전달 지원. 식순을 만든 MC가 본식 진행·식전영상 제작까지 (수도권).'
+  '예식 정보·식순·사회자 멘트를 5단계로 입력하면 AI가 큐시트를 만들어 드립니다. 인쇄·이메일 전달 지원. 식순을 만든 MC가 본식 진행까지 (수도권).'
 
 export const SEO_KEYWORDS =
-  '웨딩 큐시트, 식순표, AI 멘트, 사회자 큐시트, 결혼식 진행, 예식 식순, 큐시트 만들기, ENX 웨딩, 웨딩 MC, 식전영상, 사회자 멘트, 본식 진행'
+  '웨딩 큐시트, 식순표, AI 멘트, 사회자 큐시트, 결혼식 진행, 예식 식순, 큐시트 만들기, ENX 웨딩, 웨딩 MC, 사회자 멘트, 본식 진행'
 
 export const SEO_OG_TITLE = 'AI 자동 식순 큐시트 — ENX 웨딩 · MC'
 
@@ -33,7 +33,6 @@ export type SitemapEntry = {
 export const SITEMAP_PATHS: SitemapEntry[] = [
   { path: '/', changefreq: 'weekly', priority: '1.0' },
   { path: '/mc', changefreq: 'monthly', priority: '0.85' },
-  { path: '/video', changefreq: 'monthly', priority: '0.85' },
 ]
 
 export function buildRobotsTxt(siteUrl: string): string {

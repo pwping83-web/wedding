@@ -156,7 +156,7 @@ export default function Landing({ onStart, onLoadQct, onAdmin }: Props) {
           onClick={scrollToMarketingSections}
           className="mt-3 w-full text-[12px] text-muted-text leading-relaxed [word-break:keep-all] underline-offset-2 hover:text-charcoal hover:underline"
         >
-          ↓ MC 진행 영상 · 식전영상 무료 제작
+          ↓ MC 진행 영상 보기
         </button>
       </div>
       </section>

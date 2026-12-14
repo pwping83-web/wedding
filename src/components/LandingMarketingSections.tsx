@@ -1,10 +1,6 @@
 import Btn from './mobile/Btn'
 import McProgressVideos from './McProgressVideos'
-import {
-  landingMcBenefitLine,
-  landingVideoBenefitLine,
-  landingVideoSectionTitle,
-} from '../config/marketingCopy'
+import { landingMcBenefitLine } from '../config/marketingCopy'
 import { goToMarketing } from '../lib/marketingRoutes'
 
 const sectionTitleClass =
@@ -28,16 +24,6 @@ export default function LandingMarketingSections() {
         </p>
         <Btn variant="secondary" onClick={() => goToMarketing('mc')}>
           MC 소개 보기
-        </Btn>
-      </section>
-
-      <section className="landing-card space-y-4">
-        <h2 className={sectionTitleClass}>{landingVideoSectionTitle}</h2>
-        <p className="text-[13px] text-charcoal/90 text-center leading-relaxed [word-break:keep-all]">
-          {landingVideoBenefitLine}
-        </p>
-        <Btn variant="secondary" onClick={() => goToMarketing('video')}>
-          자세히 보기
         </Btn>
       </section>
     </div>
